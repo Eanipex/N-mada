@@ -22,7 +22,6 @@ jobs:
         uses: gradle/actions/setup-gradle@v5
         with:
           gradle-version: '8.4'
-          cache: false
 
       - name: Generar wrapper si falta
         run: gradle wrapper --gradle-version 8.4 --distribution-type bin

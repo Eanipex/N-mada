@@ -1,4 +1,4 @@
-package com.edmond.Nómada
+package com.edmond.nomada
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity

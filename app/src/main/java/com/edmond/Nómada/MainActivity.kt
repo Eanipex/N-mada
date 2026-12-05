@@ -16,7 +16,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             MaterialTheme(colorScheme = darkColorScheme()) {
                 Surface(modifier = Modifier.fillMaxSize()) {
-                    PantallaInicial()
+                    PantallaNomada()
                 }
             }
         }
@@ -24,14 +24,16 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun PantallaInicial() {
+fun PantallaNomada() {
     Column(
-        modifier = Modifier.fillMaxSize().padding(24.dp),
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(24.dp),
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        Text("Nómada", style = MaterialTheme.typography.headlineMedium)
-        Spacer(modifier = Modifier.height(12.dp))
-        Text("Compilación nativa exitosa desde Android.")
+        Text("Nómada", style = MaterialTheme.typography.headlineLarge)
+        Spacer(modifier = Modifier.height(10.dp))
+        Text("Social Run • Recuperación • Rachas")
     }
 }
